@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P01_StudentSystem", "P01_StudentSystem\P01_StudentSystem.csproj", "{843E0765-7224-4AA1-8AB7-41C5E1B0A8C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P02_SalesDatabase", "P02_SalesDatabase\P02_SalesDatabase.csproj", "{DCE6D921-34E8-4110-ACD1-854D96E52DF4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{843E0765-7224-4AA1-8AB7-41C5E1B0A8C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{843E0765-7224-4AA1-8AB7-41C5E1B0A8C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{843E0765-7224-4AA1-8AB7-41C5E1B0A8C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{843E0765-7224-4AA1-8AB7-41C5E1B0A8C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCE6D921-34E8-4110-ACD1-854D96E52DF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCE6D921-34E8-4110-ACD1-854D96E52DF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCE6D921-34E8-4110-ACD1-854D96E52DF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCE6D921-34E8-4110-ACD1-854D96E52DF4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
